@@ -10,7 +10,7 @@ import com.batch_processing.db_clean.classes.BatchResult;
 public class DbCleanupService {
     private final UsersBatchWorkerService usersBatchWorkerService;
     private final Logger logger = LoggerFactory.getLogger(DbCleanupService.class);
-    private static final int BATCH_SIZE = 100;
+    private static final int BATCH_SIZE = 1000;
 
     public DbCleanupService(UsersBatchWorkerService usersBatchWorkerService) {
         this.usersBatchWorkerService = usersBatchWorkerService;
